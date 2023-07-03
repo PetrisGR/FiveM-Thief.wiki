@@ -2,17 +2,17 @@
 
 ## Client Exports
 
-### Is Player Stealing
+### IsPlayerStealing()
 ```lua 
 exports["petris-thief"]:IsPlayerStealing()
 ```
 
-### Is Player Being Robbed
+### IsPlayerBeingRobbed()
 ```lua 
 exports["petris-thief"]:IsPlayerBeingRobbed()
 ```
 
-### Has Player Hands Up
+### HasPlayerHandsUp()
 ```lua 
 exports["petris-thief"]:HasPlayerHandsUp()
 ```
